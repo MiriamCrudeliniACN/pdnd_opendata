@@ -1,0 +1,103 @@
+id,name,count,producerName
+0,Totale,53,Agenzia per L'Italia Digitale
+0,Totale,55,Regione Toscana
+0,Totale,58,Regione Puglia
+0,Totale,62,Regione Liguria
+0,Totale,77,Ministero dell'Interno
+0,Totale,79,Regione Lazio
+0,Totale,80,Regione Lombardia
+0,Totale,90,Ministero delle infrastrutture e dei trasporti
+0,Totale,168,Ministero del Lavoro e delle Politiche Sociali
+0,Totale,195,Istituto Nazionale Previdenza Sociale - INPS
+1,Altre Pubbliche Amministrazioni locali,1,Agenzia Regionale per Le Politiche Attive del Lavoro - Arpal Umbria
+1,Altre Pubbliche Amministrazioni locali,1,Ente Parco Nazionale delle Foreste Casentinesi Monte Falterona e Campigna
+1,Altre Pubbliche Amministrazioni locali,2,Comunita' Montana Castelli Romani - Prenestini
+1,Altre Pubbliche Amministrazioni locali,2,Consorzio B.I.M. Piave di Treviso
+1,Altre Pubbliche Amministrazioni locali,3,Unione Dei Comuni Delle Terre del Sole
+1,Altre Pubbliche Amministrazioni locali,5,Unione della Romagna Faentina
+1,Altre Pubbliche Amministrazioni locali,6,Comunita' Montana dei Laghi Bergamaschi
+1,Altre Pubbliche Amministrazioni locali,6,Unione Dei Comuni Alta Sabina
+1,Altre Pubbliche Amministrazioni locali,9,Autorita' di Sistema Portuale del Mare Adriatico Meridionale
+1,Altre Pubbliche Amministrazioni locali,30,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura"
+2,Aziende sanitarie locali e Strutture di ricovero,3,Azienda Sanitaria Provinciale di Agrigento
+2,Aziende sanitarie locali e Strutture di ricovero,3,"Azienda Ospedaliero-Universitaria Policlinico ""G. Rodolico-San Marco"" di Catania"
+2,Aziende sanitarie locali e Strutture di ricovero,3,Azienda Sanitaria dell'Alto Adige - Suedtiroler Sanitaetsbetrieb
+2,Aziende sanitarie locali e Strutture di ricovero,3,Azienda Unita' Sanitaria Locale Toscana Centro
+2,Aziende sanitarie locali e Strutture di ricovero,3,Azienda Sanitaria Locale Napoli 1 Centro
+2,Aziende sanitarie locali e Strutture di ricovero,3,Azienda Sanitaria Locale di Matera
+2,Aziende sanitarie locali e Strutture di ricovero,4,Azienda Ospedaliera Dei Colli
+2,Aziende sanitarie locali e Strutture di ricovero,5,Azienda Sanitaria Locale di Salerno
+2,Aziende sanitarie locali e Strutture di ricovero,5,A.O.U. San Luigi Gonzaga
+2,Aziende sanitarie locali e Strutture di ricovero,6,Azienda Sanitaria Locale 2 Lanciano Vasto Chieti
+3,Comuni,11,Comune di Giugliano In Campania
+3,Comuni,11,Comune di Gallarate
+3,Comuni,12,Comune di Catania
+3,Comuni,12,Comune di Benevento
+3,Comuni,12,Comune di Genova
+3,Comuni,12,Comune di Casoria
+3,Comuni,13,Comune di Torino
+3,Comuni,14,ROMA CAPITALE
+3,Comuni,14,Comune di Savona
+3,Comuni,14,Comune di Brescia
+4,Enti Nazionali di Previdenza ed Assistenza Sociale,4,Istituto Nazionale per l'Assicurazione contro gli Infortuni sul Lavoro - INAIL
+4,Enti Nazionali di Previdenza ed Assistenza Sociale,195,Istituto Nazionale Previdenza Sociale - INPS
+5,Province e Città Metropolitane,1,Citta' Metropolitana di Genova
+5,Province e Città Metropolitane,1,Provincia di Vercelli
+5,Province e Città Metropolitane,1,Provincia di Lodi
+5,Province e Città Metropolitane,1,Citta' Metropolitana di Napoli
+5,Province e Città Metropolitane,2,Provincia di Ravenna
+5,Province e Città Metropolitane,2,Provincia di Brescia
+5,Province e Città Metropolitane,2,Provincia di Modena
+5,Province e Città Metropolitane,3,Citta' Metropolitana di Venezia
+5,Province e Città Metropolitane,4,Citta' Metropolitana di Milano
+5,Province e Città Metropolitane,6,Provincia di Campobasso
+6,Altre Pubbliche Amministrazioni Centrali,5,Federazione Nazionale degli Ordini dei Veterinari Italiani - FNOVI
+6,Altre Pubbliche Amministrazioni Centrali,5,Federazione Nazionale Ordini Professioni Infermieristiche (FNOPI)
+6,Altre Pubbliche Amministrazioni Centrali,5,FEDERAZIONE NAZIONALE ORDINI DELLA PROFESSIONE DI OSTETRICA
+6,Altre Pubbliche Amministrazioni Centrali,5,Consiglio Nazionale dell'Ordine degli Psicologi
+6,Altre Pubbliche Amministrazioni Centrali,5,FEDERAZIONE NAZIONALE ORDINI DELLA PROFESSIONE SANITARIA DI FISIOTERAPISTA
+6,Altre Pubbliche Amministrazioni Centrali,6,Agenzia Italiana del Farmaco - AIFA
+6,Altre Pubbliche Amministrazioni Centrali,6,Federazione Ordini Farmacisti Italiani
+6,Altre Pubbliche Amministrazioni Centrali,7,Agenzia per le Erogazioni in Agricoltura - AGEA
+6,Altre Pubbliche Amministrazioni Centrali,10,Federazione Nazionale degli Ordini dei Medici Chirurghi e degli Odontoiatri
+6,Altre Pubbliche Amministrazioni Centrali,27,Istituto Superiore per la Protezione e la Ricerca Ambientale
+7,Regioni e Province Autonome,50,Regione Piemonte
+7,Regioni e Province Autonome,51,Regione Marche
+7,Regioni e Province Autonome,51,Regione Umbria
+7,Regioni e Province Autonome,52,Regione Campania
+7,Regioni e Province Autonome,52,Regione Autonoma Friuli-Venezia Giulia
+7,Regioni e Province Autonome,55,Regione Toscana
+7,Regioni e Province Autonome,58,Regione Puglia
+7,Regioni e Province Autonome,62,Regione Liguria
+7,Regioni e Province Autonome,79,Regione Lazio
+7,Regioni e Province Autonome,80,Regione Lombardia
+8,Scuole,1,ISTITUTO COMPRENSIVO - SAN MARTINO SICCOMARIO
+9,Stazioni Appaltanti e Gestori di pubblici servizi,1,Trentino Digitale S.p.a.
+9,Stazioni Appaltanti e Gestori di pubblici servizi,1,SOCIETA' ACQUA LODIGIANA S.R.L. O PIU' BREVEMENTE S.A.L. S.R.L.
+9,Stazioni Appaltanti e Gestori di pubblici servizi,2,MEDIO CHIAMPO SPA
+9,Stazioni Appaltanti e Gestori di pubblici servizi,3,PagoPa S.p.A.
+9,Stazioni Appaltanti e Gestori di pubblici servizi,4,Istituto Poligrafico e Zecca dello Stato S.P.A.
+9,Stazioni Appaltanti e Gestori di pubblici servizi,6,GEROPA SRL
+9,Stazioni Appaltanti e Gestori di pubblici servizi,11,Molise Dati Societa' Informatica Molisana Spa
+9,Stazioni Appaltanti e Gestori di pubblici servizi,13,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A."""
+10,Università e AFAM,9,Universita' degli Studi di Bergamo
+10,Università e AFAM,10,Conservatorio di Musica Giuseppe Verdi di Milano
+10,Università e AFAM,11,Universita' degli Studi di Messina
+10,Università e AFAM,11,Universita Degli Studi di Milano
+10,Università e AFAM,12,Alma Mater Studiorum - Universita' di Bologna
+10,Università e AFAM,14,"CONSERVATORIO STATALE DI MUSICA ""PIETRO MASCAGNI"" - LIVORNO"
+10,Università e AFAM,14,Issm Toscanini Ribera
+10,Università e AFAM,16,Universita' degli Studi di Foggia
+10,Università e AFAM,18,Universita' degli Studi di Parma
+10,Università e AFAM,51,Accademia Belle Arti di Napoli
+11,Enti privati,3,AMBITO S.R.L.
+12,Pubbliche Amministrazioni Centrali,18,MINISTERO DELL'UNIVERSITA' E DELLA RICERCA
+12,Pubbliche Amministrazioni Centrali,23,Agenzia del Demanio
+12,Pubbliche Amministrazioni Centrali,24,Istituto centrale per la digitalizzazione del patrimonio culturale - Digital Library - Ministero della Cultura
+12,Pubbliche Amministrazioni Centrali,25,Dipartimento della Funzione Pubblica
+12,Pubbliche Amministrazioni Centrali,37,Autorita' Nazionale Anticorruzione - A.N.AC.
+12,Pubbliche Amministrazioni Centrali,43,Agenzia delle Entrate
+12,Pubbliche Amministrazioni Centrali,53,Agenzia per L'Italia Digitale
+12,Pubbliche Amministrazioni Centrali,77,Ministero dell'Interno
+12,Pubbliche Amministrazioni Centrali,90,Ministero delle infrastrutture e dei trasporti
+12,Pubbliche Amministrazioni Centrali,168,Ministero del Lavoro e delle Politiche Sociali
